@@ -1,0 +1,44 @@
+{
+  "patent_number": "US11199850B2",
+  "started_at": "2025-12-11T15:02:14.122423",
+  "completed_at": "2025-12-11T15:03:29.715806",
+  "categories": {
+    "oem_products": {
+      "category": "oem_products",
+      "findings_count": 0,
+      "sources_count": 33,
+      "products_discovered": 0,
+      "specifications_extracted": 0,
+      "documents_processed": 0,
+      "status": "completed",
+      "error": null,
+      "duration_seconds": 20.73708
+    },
+    "tier1_suppliers": {
+      "category": "tier1_suppliers",
+      "findings_count": 0,
+      "sources_count": 12,
+      "products_discovered": 0,
+      "specifications_extracted": 0,
+      "documents_processed": 0,
+      "status": "completed",
+      "error": null,
+      "duration_seconds": 29.035235
+    },
+    "regulatory_standards": {
+      "category": "regulatory_standards",
+      "findings_count": 0,
+      "sources_count": 10,
+      "products_discovered": 0,
+      "specifications_extracted": 0,
+      "documents_processed": 0,
+      "status": "completed",
+      "error": null,
+      "duration_seconds": 25.779512
+    }
+  },
+  "total_products": 0,
+  "total_sources": 55,
+  "research_plan_path": "data/research_plans/US11199850B2_research_plan.md",
+  "evidence_summary_path": null
+}
